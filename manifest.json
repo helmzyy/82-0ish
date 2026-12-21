@@ -1,0 +1,18 @@
+{
+  "name": "82-0 Draft",
+  "short_name": "82-0",
+  "description": "Draft a 5-man NBA lineup and chase 82-0",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0f172a",
+  "theme_color": "#f97316",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
